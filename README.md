@@ -1,0 +1,1 @@
+# AI_driven_Translator_BrowserExtension
