@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Local Ollama Translator</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="header">
+        <div>
+          <h1>Ollama Translator</h1>
+          <p>Local website and PDF translation</p>
+        </div>
+        <span id="statusDot" class="status-dot" title="Connection status"></span>
+      </header>
+
+      <section class="panel">
+        <label for="targetLanguage">Target language</label>
+        <select id="targetLanguage">
+          <option>English</option>
+          <option>Chinese (Traditional)</option>
+          <option>Chinese (Simplified)</option>
+          <option>Japanese</option>
+          <option>Korean</option>
+          <option>Spanish</option>
+          <option>French</option>
+          <option>German</option>
+          <option>Vietnamese</option>
+          <option>Thai</option>
+        </select>
+
+        <label for="model">Ollama model</label>
+        <input id="model" type="text" spellcheck="false" autocomplete="off">
+
+        <label for="endpoint">Ollama endpoint</label>
+        <input id="endpoint" type="url" spellcheck="false" autocomplete="off">
+      </section>
+
+      <section class="actions">
+        <button id="translatePage" type="button">Translate Page</button>
+        <button id="immersionPage" type="button">Immersion</button>
+        <button id="restorePage" class="secondary" type="button">Restore</button>
+      </section>
+
+      <section class="actions single">
+        <button id="openPdfTool" class="secondary" type="button">Open PDF Tool</button>
+      </section>
+
+      <p id="status" class="status">Ready</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

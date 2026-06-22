@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PDF Immersion Translator</title>
+    <link rel="stylesheet" href="pdf.css">
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="brand">
+        <h1>PDF Immersion Translator</h1>
+        <p id="status">Open a text-based PDF to begin.</p>
+      </div>
+
+      <div class="controls">
+        <label class="file-button" for="pdfFile">Open PDF</label>
+        <input id="pdfFile" type="file" accept="application/pdf,.pdf">
+
+        <select id="targetLanguage" aria-label="Target language">
+          <option>English</option>
+          <option>Chinese (Traditional)</option>
+          <option>Chinese (Simplified)</option>
+          <option>Japanese</option>
+          <option>Korean</option>
+          <option>Spanish</option>
+          <option>French</option>
+          <option>German</option>
+          <option>Vietnamese</option>
+          <option>Thai</option>
+        </select>
+
+        <button id="translatePdf" type="button" disabled>Immersion Translate</button>
+        <button id="clearTranslations" class="secondary" type="button" disabled>Clear</button>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="preview-pane">
+        <iframe id="pdfPreview" title="PDF preview"></iframe>
+        <div id="previewEmpty" class="empty">
+          <h2>No PDF loaded</h2>
+          <p>Open a PDF to preview it with Chrome's native PDF viewer.</p>
+        </div>
+      </section>
+
+      <section id="viewer" class="viewer">
+        <section class="empty">
+          <h2>No text extracted</h2>
+          <p>This panel extracts selectable PDF text and adds local Ollama translations below each paragraph.</p>
+        </section>
+      </section>
+    </main>
+
+    <script src="pdf.js"></script>
+  </body>
+</html>

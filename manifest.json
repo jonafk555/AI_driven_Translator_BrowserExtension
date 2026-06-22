@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Local Ollama Translator",
+  "description": "Translate webpages and local PDFs with a local Ollama model.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Local Ollama Translator"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": [
+    "http://localhost:11434/*",
+    "http://127.0.0.1:11434/*"
+  ]
+}
